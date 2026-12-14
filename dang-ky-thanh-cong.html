@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Đăng ký thành công · Cử nhân Tài năng AI for Business</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/coop/img/c01-4d0026f2.png">
+<link rel="stylesheet" href="assets/css/site.min.css?v=4c1053c6">
+<style>
+/* Trang cảm ơn: nền đỏ; cụm nội dung (trên nền đỏ) + hình cầu chấm lớn.
+   Màn ngang (landscape): 2 card chung hàng · màn dọc (portrait): mỗi card 1 hàng */
+.site-header--clear::before{opacity:0!important}   /* thanh menu không nền đen */
+/* trang cảm ơn: header KHÔNG dính khi cuộn (cuộn đi cùng nội dung) */
+.site-header{position:absolute!important}
+/* iPhone: vùng kéo quá (quanh Dynamic Island / dưới cùng) lấy màu nền trang → nền trang đỏ, không trắng */
+html,body{background-color:#9A0808}
+/* mobile: nền chuyển màu DỌC → mép trên 1 màu (#E0202D = theme-color, vùng Dynamic Island) và mép dưới 1 màu (#670011);
+   nền trang: trên nửa trang là màu mép trên, dưới là màu mép dưới (ô nền rất cao, ranh giới ở giữa trang)
+   → kéo quá phía trên ra màu đỏ tươi, phía dưới ra màu đỏ sẫm, liền với nền */
+@media (max-width:767px){
+  html{background:linear-gradient(180deg,#E0202D 0 50%,#670011 50% 100%) 0 50%/100% 10000% repeat-y;background-color:#E0202D}   /* Safari iPhone dùng 1 màu nền này cho cả vùng Dynamic Island lẫn vùng dưới → chọn đỏ tươi (mép trên đúng màu; vùng dưới cũng đỏ tươi — user chấp nhận 11/11) */
+  body{background:transparent}
+  main.thanks{background:linear-gradient(180deg,#E0202D 0,#E0202D 80px,#B3121C 38%,#9A0808 62%,#670011 100%)!important}
+  /* Safari iOS mới tô vùng Dynamic Island theo nền thanh header cố định (không theo theme-color) → header nền đỏ tươi = mép trên */
+  .site-header--clear,.site-header--clear.is-scrolled{background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+}
+.thanks{min-height:100vh;min-height:100lvh}   /* cao bằng màn LỚN NHẤT (kể cả phần nằm sau thanh địa chỉ nổi của Safari iOS 26) → đáy đỏ sẫm trải xuống sau thanh địa chỉ, không lộ nền trang */
+.thanks{min-height:100vh;display:flex;align-items:center;padding-block:calc(var(--header-h) + var(--s-32)) var(--s-64)}
+.thanks__grid{display:grid;grid-template-columns:1fr;gap:var(--s-24);align-items:stretch;width:100%}
+@media (orientation:landscape){.thanks__grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s-40)}}
+
+/* cụm nội dung: trên nền đỏ, canh trái, chữ trắng (như cũ) */
+.thanks__box{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;color:var(--c-white)}
+.thanks__check{width:72px;height:72px;border-radius:var(--r-full);display:grid;place-items:center;background:var(--c-white);color:var(--c-red);font-size:var(--ic-2xl);box-shadow:var(--shadow-brand);margin-bottom:var(--s-24)}
+.thanks__box h1{font-size:var(--fs-h2);text-wrap:balance}
+.thanks__box .lead{margin-top:var(--s-16);max-width:none;font-weight:var(--fw-bold);color:var(--c-white)}
+.thanks__text{margin-top:var(--s-12);max-width:none;color:var(--c-white-a85)}
+.thanks__actions{display:flex;flex-wrap:wrap;gap:var(--s-12);margin-top:var(--s-32)}
+
+/* hình cầu chấm tương tác (giống hero/footer): tự xoay, nghiêng theo chuột/ngón tay */
+.thanks__visual{position:relative;aspect-ratio:1;width:min(100%,560px);justify-self:center;align-self:center}
+.thanks__visual canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+/* to gần nửa màn: ngang ≈ 48% bề rộng màn (không quá cao màn), dọc ≈ hết bề ngang */
+/* màn ngang: mép hình cầu (chấm, bán kính 46% khung) cách mép phải màn đúng bằng padding trái của cụm nội dung */
+@media (orientation:landscape){.thanks__visual{--gw:min(36vw,66vh,540px);width:var(--gw);max-width:none;justify-self:end;margin-right:calc(var(--gw) * -.04)}}   /* lan ra sát mép phải màn, không chèn cột chữ */
+@media (orientation:portrait){
+  .thanks__visual{width:min(78%,440px)}
+  /* xếp dọc (mobile / tablet dọc): nội dung canh giữa */
+  .thanks__box{align-items:center;text-align:center}
+  .thanks__actions{justify-content:center}
+}
+.thanks{overflow:hidden}
+
+@media (max-width:1439px){.thanks__actions .btn{min-height:40px;padding:8px 20px;font-size:14px;line-height:20px}}
+/* màn dọc: logo canh giữa như cụm nội dung */
+@media (orientation:portrait){.site-header__inner{justify-content:center}.site-header .brand{margin-inline:auto}}
+@media (max-width:767px){
+  body{padding-bottom:0}
+  .thanks{padding-bottom:var(--s-32)}
+  .thanks__grid{gap:var(--s-16)}
+  .thanks__actions{margin-top:var(--s-24)}
+  .thanks__actions .btn{flex:1 1 100%}
+}
+/* iPhone: trang vẽ tràn xuống SAU vùng Dynamic Island + thanh home (viewport-fit=cover, không theme-color)
+   → 2 vùng đó hiện chính nền gradient của trang, không phụ thuộc màu nền đơn; chừa vùng an toàn cho logo / nội dung */
+.site-header{padding-top:env(safe-area-inset-top)}
+.thanks{padding-top:calc(var(--header-h) + var(--s-32) + env(safe-area-inset-top));padding-bottom:calc(var(--s-64) + env(safe-area-inset-bottom))}
+@media (max-width:767px){.thanks{padding-bottom:calc(var(--s-32) + env(safe-area-inset-bottom))}}
+/* không kéo nảy (rubber-band) → không lộ nền trang; trang vừa màn thì không cuộn được nữa. Màu nền đơn = đỏ sẫm (giờ chỉ còn lộ ở vùng dưới) */
+html,body{overscroll-behavior:none}
+/* AI for Business: robot bay thay cho hình cầu chấm */
+.thanks{background:url("assets/img/hero/bg.webp") center/cover no-repeat}
+.thanks__visual{display:grid;place-items:center}
+.thanks__visual img{width:72%;height:auto;scale:-1 1;animation:bot 6s ease-in-out infinite;filter:drop-shadow(0 30px 60px rgba(120,0,10,.5))}
+@keyframes bot{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-22px) rotate(-3deg)}}
+.brand img{height:44px;width:auto}
+/* nút trên nền đỏ: hover sang đỏ sáng */
+.thanks .btn--light:hover{background-color:#FF3341;color:#fff;box-shadow:0 12px 32px -10px rgba(255,40,60,.75)}
+.thanks .btn--ghost:hover{background:#FF3341;box-shadow:inset 0 0 0 1px #FF3341,0 12px 32px -10px rgba(255,40,60,.75)}
+@media (prefers-reduced-motion:reduce){.thanks__visual img{animation:none}}
+</style>
+</head>
+<body>
+<header class="site-header site-header--clear">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html" aria-label="Về trang AI for Business"><img src="assets/logo/UEHISB-white.svg" alt="UEH University · iSB Honours College" width="260" height="80"></a>
+  </div>
+</header>
+<main class="thanks section--dark">
+  <div class="container thanks__grid">
+    <section class="thanks__box" aria-labelledby="thanks-title">
+      <div class="thanks__check"><i class="ph-bold ph-check" aria-hidden="true"></i></div>
+      <h1 class="h2 h2--light" id="thanks-title">Đăng ký tư vấn <em>thành công!</em></h1>
+      <p class="lead lead--light">Cảm ơn bạn đã quan tâm đến chương trình<br><span style="white-space:nowrap">Cử nhân Tài năng AI for Business.</span></p>
+      <p class="thanks__text">UEH.ISB đã ghi nhận thông tin của bạn. Đội ngũ tư vấn tuyển sinh sẽ liên hệ để hỗ trợ bạn tìm hiểu về chương trình, học phí và lộ trình xét tuyển.</p>
+      <div class="thanks__actions">
+        <!-- TODO: thay bằng link trang chương trình AI for Business trên isb.edu.vn khi có -->
+        <a class="btn btn--light btn--lg" href="index.html">Khám phá chương trình AI for Business <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i></a>
+        <a class="btn btn--ghost btn--lg" href="tel:0909607337"><i class="ph-bold ph-phone" aria-hidden="true"></i>Hotline: 0909 607 337</a>
+      </div>
+    </section>
+    <div class="thanks__visual" aria-hidden="true"><img src="assets/img/hero/robot.webp" alt="" width="465" height="580"></div>
+  </div>
+</main>
+</body>
+</html>

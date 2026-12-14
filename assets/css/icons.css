@@ -1,0 +1,40 @@
+/* ICONS — sinh bởi tools/build-icons.py, không sửa tay */
+@font-face{font-family:"Phosphor-Bold";src:url("../fonts/phosphor-bold.woff2") format("woff2");font-weight:normal;font-style:normal;font-display:block}
+.ph-bold{font-family:"Phosphor-Bold"!important;speak:never;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;letter-spacing:0;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.ph-bold.ph-arrow-right:before{content:"\e06c"}
+.ph-bold.ph-arrow-up:before{content:"\e08e"}
+.ph-bold.ph-arrow-up-right:before{content:"\e092"}
+.ph-bold.ph-briefcase:before{content:"\e0ee"}
+.ph-bold.ph-certificate:before{content:"\e766"}
+.ph-bold.ph-chats-circle:before{content:"\e17e"}
+.ph-bold.ph-check:before{content:"\e182"}
+.ph-bold.ph-coins:before{content:"\e78e"}
+.ph-bold.ph-cpu:before{content:"\e610"}
+.ph-bold.ph-database:before{content:"\e1de"}
+.ph-bold.ph-envelope-simple:before{content:"\e218"}
+.ph-bold.ph-gear-six:before{content:"\e272"}
+.ph-bold.ph-globe-stand:before{content:"\e290"}
+.ph-bold.ph-hourglass-medium:before{content:"\e2b8"}
+.ph-bold.ph-lightbulb-filament:before{content:"\e63c"}
+.ph-bold.ph-map-pin:before{content:"\e316"}
+.ph-bold.ph-megaphone:before{content:"\e324"}
+.ph-bold.ph-paper-plane-tilt:before{content:"\e398"}
+.ph-bold.ph-phone:before{content:"\e3b8"}
+.ph-bold.ph-play:before{content:"\e3d0"}
+.ph-bold.ph-rocket-launch:before{content:"\e3fe"}
+.ph-bold.ph-shopping-cart-simple:before{content:"\e420"}
+.ph-bold.ph-stack:before{content:"\e466"}
+.ph-bold.ph-student:before{content:"\e73e"}
+.ph-bold.ph-target:before{content:"\e47c"}
+.ph-bold.ph-translate:before{content:"\e4a2"}
+.ph-bold.ph-users:before{content:"\e4d6"}
+.ph-bold.ph-x:before{content:"\e4f6"}
+@font-face{font-family:"Phosphor-Fill";src:url("../fonts/phosphor-fill.woff2") format("woff2");font-weight:normal;font-style:normal;font-display:block}
+.ph-fill{font-family:"Phosphor-Fill"!important;speak:never;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;letter-spacing:0;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.ph-fill.ph-brain:before{content:"\e74e"}
+.ph-fill.ph-chart-scatter:before{content:"\eaac"}
+.ph-fill.ph-cloud-arrow-up:before{content:"\e1ae"}
+.ph-fill.ph-flag-checkered:before{content:"\ea38"}
+.ph-fill.ph-kanban:before{content:"\eb54"}
+.ph-fill.ph-rocket-launch:before{content:"\e3fe"}
+.ph-fill.ph-strategy:before{content:"\ea3a"}
