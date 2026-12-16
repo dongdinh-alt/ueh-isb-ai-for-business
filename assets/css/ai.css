@@ -735,3 +735,14 @@
   #trai-nghiem .exp-block--tight .corp--v2 .asp5 li i{font-size:20px}
   #trai-nghiem .exp-block--tight .corp--v2 .asp5 li:last-child{grid-column:1 / -1}
 }
+
+/* bôi chọn chữ trên nền tối: nền trắng, chữ đen (mặc định base.css là nền đỏ nhạt + chữ đen → không đọc được trên nền tối) */
+.aih ::selection,.tech ::selection,.section--dark ::selection,.footer ::selection,.site-header ::selection,.modal ::selection{background:#fff;color:#111}
+/* form nền trắng nằm trong vùng tối (Đăng ký tư vấn, popup) → giữ kiểu bôi chọn mặc định */
+.section--dark .form ::selection,.modal .form ::selection{background:var(--c-red-a12);color:var(--c-ink)}
+
+/* lộ trình: chú thích tiếng Anh trong tiêu đề chặng nhỏ hơn để tiêu đề giữ 2 dòng */
+.stage__t .stage__en{font-size:.72em;font-weight:700;white-space:nowrap}
+
+/* header khi cuộn / mở menu: nền đỏ đậm (crimson #670011) thay cho xám đen */
+.site-header::before{background:rgba(103,0,17,.94)}
